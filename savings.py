@@ -61,5 +61,4 @@ if days > 0:
 else:
     print("Invalid number of days. Please enter a number greater than 0.")
 
-
 input("Press Enter to exit the program...")
