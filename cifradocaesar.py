@@ -69,5 +69,3 @@ while(True):
         
 
 input('Presiona un tecla para cerrar el programa')
-
-
