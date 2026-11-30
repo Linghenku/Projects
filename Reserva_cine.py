@@ -44,4 +44,3 @@ else:
 
 total_price = base_price + extra_charges + service_charge - discount
 print('Total Price:', total_price)
-
